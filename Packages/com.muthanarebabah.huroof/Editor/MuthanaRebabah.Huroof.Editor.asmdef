@@ -1,0 +1,7 @@
+{
+    "name": "MuthanaRebabah.Huroof.Editor",
+    "rootNamespace": "MuthanaRebabah.Huroof.Editor",
+    "references": ["MuthanaRebabah.Huroof", "Unity.TextMeshPro"],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": true
+}
