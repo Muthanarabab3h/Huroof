@@ -1,0 +1,6 @@
+{
+    "name": "MuthanaRebabah.Huroof",
+    "rootNamespace": "MuthanaRebabah.Huroof",
+    "references": ["Unity.TextMeshPro"],
+    "autoReferenced": true
+}
