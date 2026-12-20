@@ -1,0 +1,10 @@
+{
+    "name": "MuthanaRebabah.Huroof.Editor.Tests",
+    "rootNamespace": "MuthanaRebabah.Huroof.Editor.Tests",
+    "references": ["MuthanaRebabah.Huroof", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+    "includePlatforms": ["Editor"],
+    "overrideReferences": true,
+    "precompiledReferences": ["nunit.framework.dll"],
+    "autoReferenced": false,
+    "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}
