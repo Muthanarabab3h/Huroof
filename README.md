@@ -2,9 +2,11 @@
 
 Arabic for any existing TextMeshPro text in Unity, plus a typewriter that reveals Arabic in reading order.
 
-[![Demo scene: a 3D Arabic sign, a wrapped paragraph and a dialogue box with a mixed Arabic and English line](docs/demo.png)](docs/typewriter.mp4)
+![Dialogue line with tashkeel, then a mixed Arabic and English line, revealed from the right](docs/typewriter.gif)
 
-Videos: [typewriter](docs/typewriter.mp4) · [mixed text and digits](docs/mixed-text.mp4) · [3D world-space sign](docs/world-space.mp4)
+![Mixed line switching between Western and Arabic-Indic digits](docs/mixed-text.gif)
+
+![3D world-space sign in Arabic](docs/world-space.gif)
 
 ## Why
 
