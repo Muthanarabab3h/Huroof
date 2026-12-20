@@ -1,0 +1,26 @@
+{
+  "name": "com.muthanarebabah.huroof",
+  "version": "1.0.0",
+  "displayName": "Huroof - Arabic Text for TextMeshPro",
+  "description": "Arabic for any existing TextMeshPro text without swapping components, plus a typewriter and per-letter effects that run in Arabic reading order.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "Muthana Rebabah",
+    "url": "https://github.com/Muthanarabab3h"
+  },
+  "documentationUrl": "https://github.com/Muthanarabab3h/Huroof#readme",
+  "changelogUrl": "https://github.com/Muthanarabab3h/Huroof/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/Muthanarabab3h/Huroof/blob/main/LICENSE",
+  "keywords": ["arabic", "rtl", "textmeshpro", "tmp", "typewriter", "localization"],
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "samples": [
+    {
+      "displayName": "Demo",
+      "description": "Dialogue box with the typewriter, a wrapped paragraph, a 3D sign and a digit toggle. Includes Noto Naskh Arabic (OFL).",
+      "path": "Samples~/Demo"
+    }
+  ]
+}
