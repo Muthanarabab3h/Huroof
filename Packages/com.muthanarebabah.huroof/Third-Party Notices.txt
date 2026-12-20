@@ -1,0 +1,17 @@
+Third-Party Notices
+
+This package contains third-party software governed by the license indicated below.
+
+---------
+
+Component Name: Noto Naskh Arabic (font)
+
+License Type: SIL Open Font License, Version 1.1 (OFL-1.1)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+
+Used by: the Demo sample only (NotoNaskhArabic.ttf and the font asset made from it)
+
+The full license text is in OFL.txt, in the same folder as the font.
+
+---------
